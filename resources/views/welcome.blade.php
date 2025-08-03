@@ -1,0 +1,1 @@
+<h1>Bismillah bisa laravel 2 minggu</h1>
